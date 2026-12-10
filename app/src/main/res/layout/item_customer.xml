@@ -5,8 +5,11 @@
     android:layout_height="wrap_content"
     android:layout_marginHorizontal="8dp"
     android:layout_marginVertical="4dp"
-    app:cardCornerRadius="8dp"
-    app:cardElevation="2dp">
+    app:cardBackgroundColor="@color/sharebite_card_bg"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="2dp"
+    app:strokeColor="@color/sharebite_card_tint"
+    app:strokeWidth="1dp">
 
     <androidx.constraintlayout.widget.ConstraintLayout
         android:layout_width="match_parent"
@@ -17,10 +20,11 @@
             android:id="@+id/tvCid"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-
+            android:background="@color/sharebite_card_tint"
             android:paddingHorizontal="8dp"
             android:paddingVertical="4dp"
             android:text="ID: #1"
+            android:textColor="@color/sharebite_primary_dark"
             android:textSize="12sp"
             android:textStyle="bold"
             app:layout_constraintStart_toStartOf="parent"
@@ -31,8 +35,9 @@
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_marginTop="6dp"
+            android:layout_marginEnd="8dp"
             android:text="Customer Name"
-            android:textColor="@color/black"
+            android:textColor="@color/sharebite_text_primary"
             android:textSize="16sp"
             android:textStyle="bold"
             app:layout_constraintEnd_toStartOf="@+id/btnEdit"
@@ -44,8 +49,9 @@
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_marginTop="2dp"
+            android:layout_marginEnd="8dp"
             android:text="City: New York"
-            android:textColor="#666666"
+            android:textColor="@color/sharebite_text_secondary"
             android:textSize="14sp"
             app:layout_constraintEnd_toStartOf="@+id/btnEdit"
             app:layout_constraintStart_toStartOf="parent"
@@ -61,10 +67,12 @@
             android:paddingHorizontal="12dp"
             android:paddingVertical="6dp"
             android:text="Edit"
+            android:textColor="@color/sharebite_primary"
             android:textSize="12sp"
             app:layout_constraintBottom_toBottomOf="parent"
             app:layout_constraintEnd_toStartOf="@+id/btnDelete"
-            app:layout_constraintTop_toTopOf="parent" />
+            app:layout_constraintTop_toTopOf="parent"
+            app:strokeColor="@color/sharebite_primary" />
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btnDelete"
@@ -77,12 +85,12 @@
             android:paddingHorizontal="12dp"
             android:paddingVertical="6dp"
             android:text="Delete"
-            android:textColor="#D32F2F"
+            android:textColor="@color/sharebite_danger"
             android:textSize="12sp"
             app:layout_constraintBottom_toBottomOf="parent"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintTop_toTopOf="parent"
-            app:strokeColor="#D32F2F" />
+            app:strokeColor="@color/sharebite_danger" />
 
     </androidx.constraintlayout.widget.ConstraintLayout>
 </com.google.android.material.card.MaterialCardView>

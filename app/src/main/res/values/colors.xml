@@ -2,4 +2,15 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+    <!-- ShareBite Eco Green Palette -->
+    <color name="sharebite_primary">#27845D</color>
+    <color name="sharebite_primary_dark">#1B5E3F</color>
+    <color name="sharebite_accent">#399B68</color>
+    <color name="sharebite_background">#F3F9F3</color>
+    <color name="sharebite_card_bg">#FFFFFF</color>
+    <color name="sharebite_card_tint">#DDF1E2</color>
+    <color name="sharebite_text_primary">#1E3329</color>
+    <color name="sharebite_text_secondary">#4E6E5C</color>
+    <color name="sharebite_danger">#D32F2F</color>
 </resources>
